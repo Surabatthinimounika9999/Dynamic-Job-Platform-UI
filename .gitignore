@@ -1,0 +1,21 @@
+﻿# Node
+node_modules/
+/dist
+/build
+/.cache
+/.parcel-cache
+/.turbo
+.vscode/
+.DS_Store
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+# OS
+Thumbs.db
+Desktop.ini
+# Vite
+dist/
+.vite
